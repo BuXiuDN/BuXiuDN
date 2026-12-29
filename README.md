@@ -1,6 +1,6 @@
 <div align="center">
 
-<!-- 顶部动态波浪头图 --> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:06B6D4&height=185&section=header&text=BuXiuDN&fontSize=54&fontColor=F8FAFC&fontAlignY=38&desc=AI%20Agent%20%26%20Harness%20Engineering%20%7C%20Open%20Source%20Contributor&descAlignY=60&descSize=16&animation=fadeIn" width="100%" alt="BuXiuDN Header" />
+<!-- 顶部动态波浪头图（已移除会导致 SVG XML 解析失败的 & 字符） --> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:06B6D4&height=185&section=header&text=BuXiuDN&fontSize=54&fontColor=F8FAFC&fontAlignY=38&desc=AI%20Agent%20%7C%20Harness%20Engineering%20%7C%20Open%20Source%20Contributor&descAlignY=60&descSize=16&animation=fadeIn" width="100%" alt="BuXiuDN Header" />
 
 <!-- 动态打字标语 --> <a href="https://github.com/BuXiuDN"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1200&color=38BDF8&center=true&vCenter=true&width=700&lines=Hi+there%2C+I'm+BuXiuDN+(%E4%B8%8D%E4%BF%AE%E7%94%B5%E8%84%91)+%F0%9F%91%8B;Building+dsh-forge+%E2%80%94+Multi-Agent+Plugin+for+DeepSeek+Harness;Contributing+to+Multica%2C+GoClaw%2C+TeamAI+%26+Vibe+Usage;Exploring+AI+Full-Stack%2C+MCP+%26+Agent+Orchestration" alt="Typing SVG" /> </a>
 
@@ -27,7 +27,9 @@
 
 ### [BuXiuDN/dsh-forge](https://github.com/BuXiuDN/dsh-forge)
 
-> 为 **DeepSeek Harness (DSH)** 独立开发的多智能体分阶段任务编排插件（MIT License · 同步发布于 [GitHub](https://github.com/BuXiuDN/dsh-forge) 与 [CNB](https://www.google.com/search?q=https%3A%2F%2Fcnb.cool%2FBuXiuDN%2Fdsh-forge)）
+<p> <a href="https://github.com/BuXiuDN/dsh-forge/stargazers"> <img src="https://img.shields.io/github/stars/BuXiuDN/dsh-forge?style=flat-square&color=6366F1&logo=github" alt="dsh-forge Stars" /> </a> <a href="https://github.com/BuXiuDN/dsh-forge/blob/main/LICENSE"> <img src="https://img.shields.io/github/license/BuXiuDN/dsh-forge?style=flat-square&color=0EA5E9" alt="dsh-forge License" /> </a> <a href="https://github.com/BuXiuDN/dsh-forge/commits/main"> <img src="https://img.shields.io/github/last-commit/BuXiuDN/dsh-forge?style=flat-square&color=10B981" alt="dsh-forge Last Commit" /> </a> <a href="https://cnb.cool/BuXiuDN/dsh-forge"> <img src="https://img.shields.io/badge/Mirror-CNB-1E3A8A?style=flat-square" alt="CNB Mirror" /> </a> </p>
+
+> 为 **DeepSeek Harness (DSH)** 独立开发的多智能体分阶段任务编排插件（同步发布于 [GitHub](https://github.com/BuXiuDN/dsh-forge) 与 [CNB](https://www.google.com/search?q=https%3A%2F%2Fcnb.cool%2FBuXiuDN%2Fdsh-forge)）
 
 | 核心能力 | 说明 |
 | :--- | :--- |
@@ -35,8 +37,6 @@
 | **逐阶段模型路由** | 支持为不同阶段独立指定模型，并提供 `economy` / `balanced` / `quality` 三档预设与记忆复用 |
 | **并行调度与写入租约** | 依赖满足的独立阶段自动并行执行，重叠写入范围智能排队，进度卡实时追踪子会话状态 |
 | **验收检查与模板复用** | 执行完成后输出交付与遗留项小结，支持补测、返工及将已验收计划另存为本机模板 |
-
-<div align="center"> <a href="https://github.com/BuXiuDN/dsh-forge"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=BuXiuDN&repo=dsh-forge&theme=tokyonight&hide_border=true&bg_color=0D1117" /> <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=BuXiuDN&repo=dsh-forge&theme=default&hide_border=true" /> <img alt="dsh-forge Repo Card" src="https://github-readme-stats.vercel.app/api/pin/?username=BuXiuDN&repo=dsh-forge&theme=tokyonight&hide_border=true&bg_color=0D1117" /> </picture> </a> </div>
 
 ---
 
@@ -80,11 +80,7 @@
 
 <br /><br />
 
-<!-- GitHub Stats & Top Languages（自动适配明暗主题） --> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=BuXiuDN&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&rank_icon=github" /> <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=BuXiuDN&show_icons=true&theme=default&hide_border=true&rank_icon=github" /> <img height="175" alt="BuXiuDN GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=BuXiuDN&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&rank_icon=github" /> </picture> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=BuXiuDN&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" /> <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=BuXiuDN&layout=compact&theme=default&hide_border=true" /> <img height="175" alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BuXiuDN&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" /> </picture>
-
-<br /><br />
-
-<!-- 贡献活跃度趋势图 --> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=BuXiuDN&theme=tokyo-night&hide_border=true&area=true&bg_color=0D1117" /> <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=BuXiuDN&theme=github-compact&hide_border=true&area=true" /> <img width="96%" alt="Contribution Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=BuXiuDN&theme=tokyo-night&hide_border=true&area=true&bg_color=0D1117" /> </picture>
+<!-- 贡献活跃度趋势图（自动适配明暗主题） --> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=BuXiuDN&theme=tokyo-night&hide_border=true&area=true&bg_color=0D1117" /> <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=BuXiuDN&theme=github-compact&hide_border=true&area=true" /> <img width="96%" alt="Contribution Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=BuXiuDN&theme=tokyo-night&hide_border=true&area=true&bg_color=0D1117" /> </picture>
 
 </div>
 
