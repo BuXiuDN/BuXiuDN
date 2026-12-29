@@ -12,105 +12,69 @@
 
 </div>
 
-👋 关于我 · About Me
+---
 
-不修电脑（@BuXiuDN） — 深耕 ToB 项目交付与 AI Agent / Harness Engineering 生态的开源开发者。
+## 👋 关于我 · About Me
 
-🔨 正在打造：dsh-forge —— 面向 DeepSeek Harness 的多智能体分阶段规划与执行插件，支持需求拆解、逐阶段选模、并行子智能体调度与验收检查。
+> **不修电脑（@BuXiuDN）** — 深耕 ToB 项目交付与 **AI Agent / Harness Engineering** 生态的开源开发者。
 
-🌍 开源共建：活跃于 Coding Agent 工作区与多智能体开源社区，向 multica、goclaw、teamai-cli、vibe-usage 等项目提交了运行时接入、系统 Skill 封装与安全加固等 PR。
+* 🔨 **正在打造**：**[dsh-forge](https://github.com/BuXiuDN/dsh-forge)** —— 面向 DeepSeek Harness 的多智能体分阶段规划与执行插件，支持需求拆解、逐阶段选模、并行子智能体调度与验收检查。
+* 🌍 **开源共建**：活跃于 Coding Agent 工作区与多智能体开源社区，向 **[multica](https://github.com/multica-ai/multica)**、**[goclaw](https://github.com/nextlevelbuilder/goclaw)**、**[teamai-cli](https://github.com/Tencent/teamai-cli)**、**[vibe-usage](https://github.com/vibe-cafe/vibe-usage)** 等项目提交了运行时接入、系统 Skill 封装与安全加固等 PR。
+* 🔭 **关注方向**：AI 全栈工程、DeepSeek Harness 插件生态、Multi-Agent 编排、MCP / Agent Skills、Agent Memory 与云原生部署。
+* 💬 **欢迎交流**：如果你也在折腾 Coding Agent、DSH 插件或 AI 工程化落地，欢迎提 Issue、发 PR 或一起交流。
 
-🔭 关注方向：AI 全栈工程、DeepSeek Harness 插件生态、Multi-Agent 编排、MCP / Agent Skills、Agent Memory 与云原生部署。
+---
 
-💬 欢迎交流：如果你也在折腾 Coding Agent、DSH 插件或 AI 工程化落地，欢迎提 Issue、发 PR 或一起交流。
+## 🚀 代表原创项目 · Featured Project
 
-🚀 代表原创项目 · Featured Project
-
-BuXiuDN/dsh-forge
+### [BuXiuDN/dsh-forge](https://github.com/BuXiuDN/dsh-forge)
 
 <p> <a href="https://github.com/BuXiuDN/dsh-forge/stargazers"> <img src="https://img.shields.io/github/stars/BuXiuDN/dsh-forge?style=flat-square&color=1D4ED8&logo=github" alt="dsh-forge Stars" /> </a> <a href="https://github.com/BuXiuDN/dsh-forge/blob/main/LICENSE"> <img src="https://img.shields.io/github/license/BuXiuDN/dsh-forge?style=flat-square&color=111827" alt="dsh-forge License" /> </a> <a href="https://github.com/BuXiuDN/dsh-forge/commits/main"> <img src="https://img.shields.io/github/last-commit/BuXiuDN/dsh-forge?style=flat-square&color=2563EB" alt="dsh-forge Last Commit" /> </a> <a href="https://cnb.cool/BuXiuDN/dsh-forge"> <img src="https://img.shields.io/badge/Mirror-CNB-374151?style=flat-square" alt="CNB Mirror" /> </a> </p>
 
-为 DeepSeek Harness (DSH) 独立开发的多智能体分阶段任务编排插件（同步发布于 GitHub 与 CNB）
+> 为 **DeepSeek Harness (DSH)** 独立开发的多智能体分阶段任务编排插件（同步发布于 [GitHub](https://github.com/BuXiuDN/dsh-forge) 与 [CNB](https://www.google.com/search?q=https%3A%2F%2Fcnb.cool%2FBuXiuDN%2Fdsh-forge)）
 
-核心能力
+| 核心能力 | 说明 |
+| :--- | :--- |
+| **可编辑阶段计划** | Agent 自动将复杂需求拆解为分阶段计划与子任务，支持在确认卡中修改指令、依赖关系与验收项 |
+| **逐阶段模型路由** | 支持为不同阶段独立指定模型，并提供 `economy` / `balanced` / `quality` 三档预设与记忆复用 |
+| **并行调度与写入租约** | 依赖满足的独立阶段自动并行执行，重叠写入范围智能排队，进度卡实时追踪子会话状态 |
+| **验收检查与模板复用** | 执行完成后输出交付与遗留项小结，支持补测、返工及将已验收计划另存为本机模板 |
 
-说明
+---
 
-可编辑阶段计划
+## 🤝 核心开源贡献 · Open Source Contributions
 
-Agent 自动将复杂需求拆解为分阶段计划与子任务，支持在确认卡中修改指令、依赖关系与验收项
+长期关注并参与高星 AI Agent 与开发者工具项目的核心工程建设，涵盖 **Agent 运行时接入、安全加固、系统 Skill 封装与工具链完善**：
 
-逐阶段模型路由
+| 项目 | 技术栈 | 主要贡献与工程落点 |
+| :--- | :--- | :--- |
+| **[multica-ai/multica](https://github.com/multica-ai/multica)** | `Go` · `TypeScript` | 接入 DeepSeek Harness (`dsh`) 作为一等 Agent Runtime（[#6937](https://github.com/multica-ai/multica/issues/6937)）；修复生产环境不安全默认 JWT Secret（`MUL-6406`）与桌面端 Renderer 进程沙箱加固（`MUL-6420`）；实现 Skill 配套文件原子批量更新 |
+| **[nextlevelbuilder/goclaw](https://github.com/nextlevelbuilder/goclaw)** | `Go` | 为多租户 Go AI Agent 框架贡献内置 **AnySearch** 系统级 Skill，支持搜索与垂直场景检索（[#1577](https://github.com/nextlevelbuilder/goclaw/issues/1577)） |
+| **[Tencent/teamai-cli](https://github.com/Tencent/teamai-cli)** | `TypeScript` | 参与团队级 AI Native CLI 工具链功能共建与代码贡献 |
+| **[vibe-cafe/vibe-usage](https://github.com/vibe-cafe/vibe-usage)** | `JavaScript` | 参与 AI Coding 工具 Token 用量统计与同步 CLI 的多轮特性与修复贡献 |
+| [polang233/dsh-plugin-index](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Fpolang233%2Fdsh-plugin-index) | `DSH Ecosystem` | 提交并维护 `dsh-forge` 插件索引收录，参与 DeepSeek Harness 社区插件生态建设 |
 
-支持为不同阶段独立指定模型，并提供 economy / balanced / quality 三档预设与记忆复用
+---
 
-并行调度与写入租约
-
-依赖满足的独立阶段自动并行执行，重叠写入范围智能排队，进度卡实时追踪子会话状态
-
-验收检查与模板复用
-
-执行完成后输出交付与遗留项小结，支持补测、返工及将已验收计划另存为本机模板
-
-🤝 核心开源贡献 · Open Source Contributions
-
-长期关注并参与高星 AI Agent 与开发者工具项目的核心工程建设，涵盖 Agent 运行时接入、安全加固、系统 Skill 封装与工具链完善：
-
-项目
-
-技术栈
-
-主要贡献与工程落点
-
-multica-ai/multica
-
-Go · TypeScript
-
-接入 DeepSeek Harness (dsh) 作为一等 Agent Runtime（#6937）；修复生产环境不安全默认 JWT Secret（MUL-6406）与桌面端 Renderer 进程沙箱加固（MUL-6420）；实现 Skill 配套文件原子批量更新
-
-nextlevelbuilder/goclaw
-
-Go
-
-为多租户 Go AI Agent 框架贡献内置 AnySearch 系统级 Skill，支持搜索与垂直场景检索（#1577）
-
-Tencent/teamai-cli
-
-TypeScript
-
-参与团队级 AI Native CLI 工具链功能共建与代码贡献
-
-vibe-cafe/vibe-usage
-
-JavaScript
-
-参与 AI Coding 工具 Token 用量统计与同步 CLI 的多轮特性与修复贡献
-
-polang233/dsh-plugin-index
-
-DSH Ecosystem
-
-提交并维护 dsh-forge 插件索引收录，参与 DeepSeek Harness 社区插件生态建设
-
-🛠️ 技术栈与关注生态 · Tech Stack & Radar
+## 🛠️ 技术栈与关注生态 · Tech Stack & Radar
 
 <div align="center">
 
-核心语言 · Languages
+**核心语言 · Languages**
 
-AI Agent 与工程工具 · AI & Engineering
+**AI Agent 与工程工具 · AI & Engineering**
 
 </div>
 
-近期技术雷达（来自日常实践与 Star 追踪）：
+**近期技术雷达（来自日常实践与 Star 追踪）：**
 
-Harness Engineering & DSH 插件生态：多智能体协作、上下文洞察、任务编排与权限隔离
+* **Harness Engineering & DSH 插件生态**：多智能体协作、上下文洞察、任务编排与权限隔离
+* **Coding Agent 工作区与自动化**：Claude Code / Codex 插件体系、多订阅聚合与 Token 统计
+* **Agent 基础设施**：MCP 协议工作流、团队级 Agent Memory、本地优先（Local-first）桌面协作应用
 
-Coding Agent 工作区与自动化：Claude Code / Codex 插件体系、多订阅聚合与 Token 统计
+---
 
-Agent 基础设施：MCP 协议工作流、团队级 Agent Memory、本地优先（Local-first）桌面协作应用
-
-📊 开发者数据看板 · Analytics & Stats
+## 📊 开发者数据看板 · Analytics & Stats
 
 <div align="center">
 
